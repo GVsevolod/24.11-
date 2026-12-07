@@ -1,0 +1,9 @@
+a, b, c = int(input()), int(input()), int(input())
+if a == b == c:
+    print('треугольник равностороний')
+elif a == b or b == c or a == c:
+    print('равнобедренный')
+elif a >= b + c or b >= a + c or c >= a + b:
+    print('такого треугольника не существует')
+else:
+    print('разносторонний')
