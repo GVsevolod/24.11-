@@ -1,0 +1,7 @@
+weight = int(input())
+if weight < 60:
+    print('вес лёгкий')
+elif weight < 64:
+    print('первый полусредний вес')
+elif weight < 69:
+    print('полусредний вес')
