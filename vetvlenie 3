@@ -1,0 +1,7 @@
+moth = int(input())
+days = 31
+if moth == 2 or moth == 4 or moth == 6 or moth == 9 or moth == 11:
+    days = days -1
+if moth == 2:
+    days = days - 2
+print(days)
